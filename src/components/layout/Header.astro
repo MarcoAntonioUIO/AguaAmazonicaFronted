@@ -2,8 +2,7 @@
 const navItems = [
   { name: 'Inicio', href: '/' },
   { name: 'Nuestra Historia', href: '/nosotros' },
-  { name: 'Compromiso', href: '/servicios' },
-  { name: 'Certificaciones', href: '/productos' },
+  { name: 'Productos', href: '/productos' },
   { name: 'Blog', href: '/blog' },
   { name: 'Contáctanos', href: '/contacto' },
 ];
@@ -12,7 +11,7 @@ const navItems = [
 <!-- Top bar -->
 <div class="top-bar py-1">
   <div class="top-bar-inner">
-    {Array(12).fill('Envío Gratis Siempre').map((text) => (
+    {Array(12).fill('Paquetes especiales para Empresas').map((text) => (
       <span>{text}</span>
     ))}
   </div>
@@ -23,8 +22,8 @@ const navItems = [
     <!-- Logo -->
 <a class="navbar-brand d-flex align-items-center me-3" href="/">
   <img
-    src="/logo.png"
-    alt="Agua Splendor"
+    src="/public/logo.png"
+    alt="Agua Amazonica"
     class="logo-img"
     width="72"
     height="72"

@@ -132,11 +132,15 @@ body {
 /* ===== HERO ===== */
 .hero-section {
   position: relative;
-  background: linear-gradient(135deg, #004a9f 0%, #0070d4 100%);
+  background-image: url('/public/FBIW12.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
   border-radius: 0 0 2rem 2rem;
   overflow: hidden;
   min-height: 620px;
-  color: white;
+  color: rgb(22, 72, 178);
 }
 
 .hero-content {
