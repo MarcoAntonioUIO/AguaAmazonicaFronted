@@ -1,6 +1,19 @@
 ##
 Paleta de colores empresarial (extraída y extendida del logo)
+# Verificar la rama
+git branch --show-current
 
+# Revisar cambios
+git status
+
+# Agregar cambios
+git add -A
+
+# Crear commit
+git commit -m "feat: descripcion de los cambios"
+
+# Sincronizar con GitHub
+git push
 
 ## COmandos git 
 
